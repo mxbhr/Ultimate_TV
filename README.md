@@ -50,3 +50,23 @@ scripts/restore.sh 192.168.1.42 backups/<date>/disabled-by-firetv-kit.txt
 - Fire OS protects some packages (the home screen, a few metrics services). They are reported as `protected` and left alone, so some home screen ads remain.
 - Fire OS updates can re-enable packages. Run the script again after an update.
 - Amazon Photos and the Amazon screensaver are kept, so the photo screensaver keeps working.
+
+## 2. Custom home screen (Projectivy Launcher)
+
+Replaces Amazon's ad-filled home screen with [Projectivy Launcher](https://github.com/spocky/miproja1):
+custom rows, wallpapers, no ads. Amazon's launcher stays installed because it also hosts Settings.
+
+```bash
+scripts/launcher.sh 192.168.1.42          # download, install, hook the Home button
+scripts/launcher.sh 192.168.1.42 --check  # show the current state
+scripts/launcher.sh 192.168.1.42 --undo   # back to Amazon's home screen
+```
+
+One step can't be scripted: in Projectivy, long-press OK → Settings → General →
+turn on **Override current launcher**.
+
+Then unplug the stick for 30 seconds and plug it back in to check the setup survives a cold boot.
+
+- **Stuck?** Long-press Home on the remote, or run `--undo`.
+- **After a Fire OS update**, Amazon may reset the Home hook. Run the script again (the app stays installed).
+- Pin another version with `PROJECTIVY_VERSION=4.xx scripts/launcher.sh <ip>`.
