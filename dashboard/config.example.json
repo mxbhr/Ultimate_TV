@@ -1,0 +1,21 @@
+{
+  "city": "Strasbourg",
+  "latitude": 48.5734,
+  "longitude": 7.7521,
+
+  "photoSeconds": 45,
+
+  "calendars": [
+    { "name": "Perso", "url": "webcal://pXX-caldav.icloud.com/published/2/XXXXXXXX", "color": "#8ec5ff" },
+    { "name": "Google", "url": "https://calendar.google.com/calendar/ical/XXXX/private-XXXX/basic.ics", "color": "#a6da95" }
+  ],
+
+  "cts": {
+    "token": "YOUR-CTS-TOKEN",
+    "stops": [
+      { "ref": "XXX", "name": "Homme de Fer" }
+    ]
+  },
+
+  "night": { "from": "23:30", "to": "07:00", "dim": 0.75 }
+}

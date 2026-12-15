@@ -80,3 +80,36 @@ Then unplug the stick for 30 seconds and plug it back in to check the setup surv
 scripts/notifications.sh 192.168.1.42          # install PiPup, grant permissions, send a test pop-up
 scripts/tv-notify.sh 192.168.1.42 "Title" "Message" --id demo
 ```
+
+## 4. TV dashboard
+
+A full-screen dashboard for the TV, also usable as the screensaver: clock, weather, calendar,
+live tram departures (CTS Strasbourg) and a photo slideshow.
+
+![Dashboard](docs/dashboard.jpg)
+
+- **Weather**: [Open-Meteo](https://open-meteo.com), no account needed.
+- **Calendar**: any iCalendar link (iCloud public calendar, Google "secret address in iCal format"...).
+- **Trams and buses**: CTS SIRI-lite API. Ask CTS for a free token (open-data@cts-strasbourg.fr).
+- **Photos**: pictures pushed to the stick, browsed with left / right on the remote.
+
+The app is a WebView around `dashboard/web`. GitHub Actions builds the APK on every push
+and publishes it as the `dashboard-latest` release.
+
+```bash
+scripts/dashboard.sh 192.168.1.42                                  # install or update
+cp dashboard/config.example.json dashboard/config.json             # then edit it
+scripts/dashboard.sh 192.168.1.42 --config dashboard/config.json   # send the settings
+scripts/dashboard.sh 192.168.1.42 --photos ~/Pictures/TV           # send photos
+scripts/dashboard.sh 192.168.1.42 --screensaver                    # use it as screensaver
+scripts/dashboard.sh 192.168.1.42 --restore-screensaver            # undo
+```
+
+Your settings (calendar links, CTS token) stay on your computer and the stick:
+`dashboard/config.json` is ignored by git.
+
+Preview in a browser, in demo mode:
+
+```bash
+cd dashboard/web && python3 -m http.server 8000   # then open http://localhost:8000
+```
