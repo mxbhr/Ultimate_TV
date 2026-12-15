@@ -1,0 +1,20 @@
+# Telemetry, ads and tracking. Safe for everyone.
+# One package per line. Lines starting with # are ignored.
+
+# Ads
+com.amazon.hybridadidservice        # advertising ID
+com.amazon.kso.blackbird            # "Special Offers" sponsored content
+com.amazon.sneakpeek                # Sneak Peek autoplay previews
+com.amazon.shoptv.client            # Amazon Shopping overlay
+com.amazon.shoptv.firetv.client     # Amazon Shopping overlay (Fire TV side)
+com.amazon.tv.democontent.provider  # store demo content
+com.amazon.aria                     # pop-up surveys
+
+# Tracking and telemetry
+com.amazon.ceviche                  # event tracker
+com.amazon.tv.acr                   # automatic content recognition
+com.amazon.perfcollection           # performance data collection
+com.amazon.tv.fw.metrics            # framework metrics
+com.amazon.wirelessmetrics.service  # Wi-Fi metrics
+com.amazon.dp.logger                # device logger
+com.amazon.device.telemetry.emitter # telemetry emitter

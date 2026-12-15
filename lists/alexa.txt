@@ -1,0 +1,11 @@
+# Alexa extras. Only if you never use the voice button on the remote.
+
+com.amazon.alexamediaplayer.runtime.ftv       # Alexa media player
+com.amazon.alexa.externalmediaplayer.fireos   # Alexa external media player
+com.amazon.tv.alexaalerts                     # Alexa alerts
+com.amazon.tv.alexanotifications              # Alexa notifications
+com.amazon.cardinal                           # Alexa cards
+com.amazon.aiondec                            # Alexa skills
+com.amazon.wha.mediabrowserservice            # Alexa audio hook
+com.amazon.spotify.mediabrowserservice        # Spotify-through-Alexa hook
+com.amazon.audiohome                          # Alexa audio home

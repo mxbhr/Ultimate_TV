@@ -1,0 +1,16 @@
+# Preinstalled Amazon apps. Optional: skip any line for an app you use.
+# Amazon Photos and the Amazon screensaver are kept on purpose
+# (they power the photo screensaver).
+
+com.amazon.imdb.tv.android.app      # Freevee
+com.imdb.livingroom.firetv          # IMDb
+com.amazon.minitv.android.app       # Amazon miniTV
+com.amazon.bueller.music            # Amazon Music
+com.amazon.gamehub                  # GameHub
+com.amazon.cloud9                   # Silk browser
+com.amazon.tahoe                    # Amazon Kids
+com.amazon.hedwig                   # Fire TV Channels
+com.amazon.tmm.tutorial             # setup tutorial
+com.amazon.tv.releasenotes          # "what's new" screens
+com.amazon.tv.localgallery          # USB photo viewer
+com.android.printspooler            # print spooler
