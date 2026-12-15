@@ -70,3 +70,13 @@ Then unplug the stick for 30 seconds and plug it back in to check the setup surv
 - **Stuck?** Long-press Home on the remote, or run `--undo`.
 - **After a Fire OS update**, Amazon may reset the Home hook. Run the script again (the app stays installed).
 - Pin another version with `PROJECTIVY_VERSION=4.xx scripts/launcher.sh <ip>`.
+
+## 3. iPhone integration and TV notifications
+
+- Control the TV, mirror iPhone apps with AirPlay, and show iPhone notifications on the TV: see [docs/iphone.md](docs/iphone.md).
+- Notifications rely on [PiPup](https://github.com/mhoogenbosch/PiPup), a small app that shows pop-ups sent over Wi-Fi.
+
+```bash
+scripts/notifications.sh 192.168.1.42          # install PiPup, grant permissions, send a test pop-up
+scripts/tv-notify.sh 192.168.1.42 "Title" "Message" --id demo
+```
